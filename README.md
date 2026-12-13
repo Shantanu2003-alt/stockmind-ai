@@ -1,5 +1,6 @@
 # stockmind-ai
-AI-powered Quantitative Stock Research Platform
+AI-powered Quantitative Stock Research Platform:
+https://stockmind-ai-shantanu.streamlit.app/
 
 StockMind AI is an educational research prototype for exploring NIFTY 50 stocks using market data and transparent quantitative calculations.
 
